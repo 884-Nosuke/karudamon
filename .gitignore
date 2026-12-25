@@ -1,0 +1,56 @@
+# ===== Unity が自動で作るフォルダ(各自のPCで作り直されるので共有しない) =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Assets の中は、上と同じ名前のフォルダがあっても共有する
+# (.meta ファイルも必ず共有する。無いと画像やスクリプトの参照が壊れる)
+!**/[Aa]ssets/**
+
+# ===== エディタ(Visual Studio / VS Code / Rider)が作るファイル =====
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb.meta
+*.mdb.meta
+
+# ===== ビルドしたもの・クラッシュ記録 =====
+*.apk
+*.aab
+*.app
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Addressables の自動生成物
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+**/[Aa]ssets/[Ss]treamingAssets/aa.meta
+**/[Aa]ssets/[Ss]treamingAssets/aa/
+
+# ===== 鍵・パスワード類(公開しない) =====
+.env
+*.keystore
+*.jks
+
+# ===== OS が作るファイル =====
+.DS_Store
+Thumbs.db
+desktop.ini
